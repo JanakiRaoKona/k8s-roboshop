@@ -25,12 +25,12 @@ spec:
       - name: janakiraodevops/mongodb:1.0.0
         image: mongodb
         resources:
-        requests:
-          cpu: "100m"
-          memory: "128Mi"
-        limits:
-          cpu: "50m"
-          memory: "128Mi"
+          requests:
+            cpu: "100m"
+            memory: "128Mi"
+          limits:
+            cpu: "50m"
+            memory: "128Mi"
         ports:
         - containerPort: 80
 
