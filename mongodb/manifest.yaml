@@ -22,8 +22,8 @@ spec:
         tier: db 
     spec:
       containers:
-      - name: janakiraodevops/mongodb:1.0.0
-        image: mongodb
+      - name: mongodb
+        image: janakiraodevops/mongodb:1.0.0
         resources:
           requests:
             cpu: "100m"
