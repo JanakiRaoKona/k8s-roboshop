@@ -26,10 +26,10 @@ spec:
         image: janakiraodevops/mongodb:1.0.0
         resources:
           requests:
-            cpu: "100m"
+            cpu: "50m"
             memory: "128Mi"
           limits:
-            cpu: "100m"
+            cpu: "75m"
             memory: "128Mi"
         ports:
         - containerPort: 80
@@ -40,6 +40,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: mongodb
+  namespace: roboshop
 spec:
 # this service will go and find the pods with below selector labels 
   selector:
