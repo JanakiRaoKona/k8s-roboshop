@@ -5,7 +5,7 @@ metadata:
   namespace: roboshop
 type: Opaque
 data:
-  MYSQL_ROOT_PASSWORD: "Um9ib1Nob3BAMQo="
+  MYSQL_ALLOW_EMPTY_PASSWORD: "Um9ib1Nob3BAMQo="
 
 ---
 
@@ -39,13 +39,13 @@ spec:
         envFrom: 
           - secretRef:
               name: mysql 
-        resources:
-          requests:
-            cpu: "50m"
-            memory: "256Mi"
-          limits:
-            cpu: "75m"
-            memory: "512Mi"
+        # resources:
+        #   requests:
+        #     cpu: "50m"
+        #     memory: "256Mi"
+        #   limits:
+        #     cpu: "75m"
+        #     memory: "512Mi"
 --- 
 
 apiVersion: v1
