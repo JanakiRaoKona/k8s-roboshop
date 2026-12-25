@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: janakiraodevops/frontend:1.0.0
+        image: janakiraodevops/frontend
 
         resources:
           requests:
