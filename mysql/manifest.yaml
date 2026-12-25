@@ -36,7 +36,7 @@ spec:
       containers:
       - name: mysql
         image: janakiraodevops/mysql:1.0.0
-        envFrom: 
+        env: 
           - secretRef:
             name: mysql 
         resources:
