@@ -36,9 +36,9 @@ spec:
       containers:
       - name: mysql
         image: janakiraodevops/mysql:1.0.0
-        env: 
+        envFrom: 
           - secretRef:
-            name: mysql 
+              name: mysql 
         resources:
           requests:
             cpu: "50m"
